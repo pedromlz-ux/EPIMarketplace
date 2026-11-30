@@ -115,6 +115,54 @@ function faqSchema(items) {
 
 const FALLBACK_POSTS = [
   {
+    id: 'local-post-selecao-epi-empresas-20261130',
+    title: 'Como Selecionar EPI para Empresas: Guia NR-6',
+    category: 'Segurança do Trabalho & NR-6',
+    readtime: '7 min',
+    slug: 'como-selecionar-epi-para-empresas-nr-6',
+    date: '2026-11-30',
+    published: true,
+    image_url: '/img/blog/como-selecionar-epi-para-empresas-nr-6.webp',
+    image_alt: 'Profissional de segurança avalia óculos, capacete, luvas e protetor auditivo em bancada industrial.',
+    meta_description: 'Saiba como selecionar EPI para empresas conforme os riscos, a NR-6 e o CA, e prepare uma cotação organizada para sua equipe.',
+    summary: 'Um guia prático para selecionar, conferir e cotar EPIs para equipes com base nos riscos da atividade e na NR-6.',
+    content: `<p>Selecionar <strong>EPI para empresas</strong> exige mais do que montar uma lista de capacetes e luvas. O equipamento precisa ser adequado ao risco da atividade, compatível com os demais itens utilizados e acompanhado das informações necessárias para seu uso e conservação. Para compras corporativas, uma seleção bem documentada também facilita a comparação de propostas e a reposição.</p>
+<p>Este guia apresenta um roteiro para organizar essa escolha. A definição dos equipamentos deve seguir o gerenciamento de riscos da empresa, as normas aplicáveis e as instruções do fabricante ou importador. Consulte a <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-6-nr-6" target="_blank" rel="noopener noreferrer">NR-6 no Ministério do Trabalho e Emprego</a> para verificar o texto oficial atualizado.</p>
+<h2>O que considerar antes de escolher EPI para empresas</h2>
+<p>Comece pela atividade real: onde ela ocorre, quais materiais são manuseados, quanto tempo dura a exposição e quais riscos foram identificados. A mesma função pode envolver tarefas distintas. Uma equipe de manutenção, por exemplo, pode atuar em painéis elétricos, movimentar materiais e trabalhar em altura, exigindo avaliações específicas para cada situação.</p>
+<p>O EPI integra o conjunto de medidas de prevenção. Sua escolha deve observar a hierarquia de controles prevista no gerenciamento de riscos, incluindo medidas coletivas e administrativas aplicáveis. Não substitua uma análise técnica por uma lista genérica de equipamentos ou pela descrição comercial de um produto.</p>
+<h2>NR-6 e seleção de EPI: como organizar o processo</h2>
+<p>A NR-6 prevê que a seleção considere, entre outros aspectos, a atividade, os riscos ocupacionais, a eficácia da proteção, as exigências das normas e a adequação ao trabalhador. A seleção deve ser registrada e pode integrar ou ser referenciada no Programa de Gerenciamento de Riscos. A participação do SESMT, quando houver, e a escuta dos empregados usuários e da CIPA ou nomeado também fazem parte do processo previsto na norma.</p>
+<p>Registre a justificativa de cada escolha e mantenha a documentação acessível aos responsáveis. Revise a seleção quando houver mudanças relevantes na atividade ou nas condições de risco, conforme as situações previstas nas normas aplicáveis. O registro não deve ser apenas uma formalidade: ele ajuda a demonstrar por que uma referência foi escolhida para determinada aplicação.</p>
+<h2>Como selecionar EPI para empresas em seis etapas</h2>
+<h3>1. Relacione as atividades e os riscos</h3>
+<p>Descreva tarefas, locais e condições de exposição. Considere riscos mecânicos, químicos, térmicos, elétricos, de ruído ou de queda quando presentes. O responsável pela avaliação deve identificar quais medidas de prevenção são necessárias e em quais situações o EPI será utilizado.</p>
+<h3>2. Defina a proteção necessária</h3>
+<p>Relacione cada risco à proteção esperada, sem presumir que todo produto de uma mesma família oferece o mesmo desempenho. Luvas podem ter aplicações diferentes; capacetes, óculos e calçados também variam por características e limitações. Confirme a proteção declarada e as condições de uso da referência específica.</p>
+<h3>3. Confira o certificado e a documentação</h3>
+<p>Para equipamentos classificados como EPI, confira o Certificado de Aprovação (CA), os dados do fabricante ou importador e a correspondência entre o certificado e o produto ofertado. Use a orientação oficial e siga o passo a passo de <a href="/consultar-ca-epi">como consultar CA de EPI</a>. Solicite ficha técnica e instruções de uso, limpeza, armazenamento e manutenção quando aplicáveis.</p>
+<h3>4. Avalie ajuste e compatibilidade</h3>
+<p>Um equipamento deve se ajustar ao usuário e ser compatível com os demais componentes do trabalho. Óculos, capacete, proteção auditiva e respiratória podem interferir entre si quando usados em conjunto. Consulte as orientações dos fabricantes e envolva os usuários na avaliação prevista pela NR-6.</p>
+<h3>5. Planeje orientação, entrega e reposição</h3>
+<p>Organize o fornecimento, o registro de entrega e as orientações para uso, conservação e limitações. A NR-6 prevê treinamento quando as características do EPI o exigirem, considerada a atividade e demais exigências aplicáveis. Mantenha um processo para verificar danos e substituir imediatamente equipamentos danificados ou extraviados, conforme a norma.</p>
+<h3>6. Prepare a cotação por referência</h3>
+<p>Informe a atividade, a proteção requerida, fabricante ou importador quando definido, código, tamanhos, quantidades e documentos necessários. Se houver referências já homologadas, inclua-as na solicitação. Isso ajuda a evitar a comparação de produtos visualmente semelhantes, mas com aplicações distintas.</p>
+<h2>Checklist para cotação de EPI para empresas</h2>
+<ul><li>Atividade, local e riscos avaliados.</li><li>Proteção necessária e referências aprovadas internamente.</li><li>Tamanhos, quantidades e compatibilidade com outros equipamentos.</li><li>CA correspondente, ficha técnica e instruções do produto.</li><li>Condições de entrega, reposição e disponibilidade.</li></ul>
+<h2>Erros comuns na compra de EPI</h2>
+<p>Evite decidir apenas por preço, cor ou aparência. Um CA encontrado na internet precisa corresponder ao equipamento, fabricante ou importador e proteção efetivamente ofertados. Também é importante não confundir validade do certificado com vida útil do produto: condições de armazenamento, uso e substituição dependem das orientações aplicáveis à referência.</p>
+<p>Outra falha é comprar sem consultar os usuários e sem verificar se os itens funcionarão juntos. Dúvidas devem ser resolvidas com o responsável pela seleção e com o fabricante ou importador antes da aquisição. Para questões frequentes sobre responsabilidades e certificação, consulte as <a href="https://www.gov.br/trabalho-e-emprego/pt-br/assuntos/inspecao-do-trabalho/seguranca-e-saude-no-trabalho/equipamentos-de-protecao-individual-epi/perguntas_e_respostas" target="_blank" rel="noopener noreferrer">perguntas e respostas oficiais do MTE</a>.</p>
+<h2>Onde cotar equipamentos para sua equipe</h2>
+<p>Conheça a página de <a href="/epi-para-empresas">EPI para empresas</a> e consulte o <a href="/produtos">catálogo de equipamentos</a>. Para atividades específicas, pesquise também as páginas de <a href="/nr-10">NR-10</a> e <a href="/trabalho-em-altura">trabalho em altura</a>. Envie a lista de referências e quantidades para confirmar documentação, disponibilidade e condições comerciais no atendimento.</p>`,
+    faq: [
+      { q: 'Como selecionar EPI para empresas?', a: 'Comece pelas atividades e riscos avaliados, defina a proteção necessária e confira CA, documentação, ajuste e compatibilidade. Registre a seleção conforme a NR-6.' },
+      { q: 'A seleção de EPI precisa ser registrada?', a: 'Sim. A NR-6 prevê o registro da seleção, que pode integrar ou ser referenciado no Programa de Gerenciamento de Riscos.' },
+      { q: 'O CA é suficiente para escolher um EPI?', a: 'Não. Além de conferir o CA e sua correspondência com o produto, avalie o risco, a proteção, o ajuste, a compatibilidade e as instruções da referência.' },
+      { q: 'Quais informações enviar para uma cotação?', a: 'Informe atividade, proteção necessária, referências, tamanhos, quantidades e documentação exigida, além de condições de entrega e reposição desejadas.' },
+    ],
+    siloBox: { label: 'Compras para equipes', title: 'Solicite uma cotação de EPI para empresas', desc: 'Envie as referências e quantidades para confirmar documentação e disponibilidade.', href: '/epi-para-empresas', btnText: 'Ver atendimento para empresas' },
+  },
+  {
   id: 'real-post-008',
   title: 'EPIs Obrigatórios: 7 Principais Equipamentos de Segurança',
   category: 'Normas & EPIs Obrigatórios',
