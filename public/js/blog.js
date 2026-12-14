@@ -51,6 +51,7 @@ let allPosts = [];
 let visibleCount = 6;
 
 const LOCAL_FEATURED_POSTS = [
+  { title: 'Trava-Quedas Retrátil ou Deslizante: Como Escolher', category: 'Trabalho em Altura & NR-35', slug: 'trava-quedas-retratil-ou-deslizante', date: '2026-12-14', image_url: '/img/blog/trava-quedas-retratil-ou-deslizante.webp', image_alt: 'Ilustração editorial de trava-quedas retrátil, dispositivo deslizante, corda e cinturão sobre uma bancada.', summary: 'Compare trava-quedas retrátil e deslizante e veja os critérios de seleção, inspeção e cotação para trabalho em altura.' },
   { title: 'Como Selecionar EPI para Empresas: Guia NR-6', category: 'Segurança do Trabalho & NR-6', slug: 'como-selecionar-epi-para-empresas-nr-6', date: '2026-11-30', image_url: '/img/blog/como-selecionar-epi-para-empresas-nr-6.webp', image_alt: 'Profissional de segurança avalia equipamentos de proteção em bancada industrial.', summary: 'Um guia prático para selecionar, conferir e cotar EPIs para equipes com base nos riscos da atividade e na NR-6.' },
   {
     title: 'Talabarte NR-35: Simples ou Duplo?',

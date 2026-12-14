@@ -115,6 +115,50 @@ function faqSchema(items) {
 
 const FALLBACK_POSTS = [
   {
+    id: 'local-post-trava-quedas-20261214',
+    title: 'Trava-Quedas Retrátil ou Deslizante: Como Escolher',
+    category: 'Trabalho em Altura & NR-35',
+    readtime: '7 min',
+    slug: 'trava-quedas-retratil-ou-deslizante',
+    date: '2026-12-14',
+    published: true,
+    image_url: '/img/blog/trava-quedas-retratil-ou-deslizante.webp',
+    image_alt: 'Ilustração editorial de trava-quedas retrátil, dispositivo deslizante, corda e cinturão sobre uma bancada.',
+    meta_description: 'Trava-quedas retrátil ou deslizante: entenda as diferenças, a compatibilidade e os critérios para cotar equipamentos para trabalho em altura.',
+    summary: 'Compare trava-quedas retrátil e deslizante e veja os critérios de seleção, inspeção e cotação para trabalho em altura.',
+    content: `<p><strong>Trava-quedas retrátil ou deslizante:</strong> qual modelo escolher para uma equipe que trabalha em altura? Ambos são dispositivos utilizados em sistemas de retenção de queda, mas funcionam de maneiras diferentes e precisam ser avaliados em conjunto com a ancoragem, o cinturão, a movimentação prevista e os demais componentes.</p>
+<p>A escolha depende da análise de risco, das condições do local e das instruções da referência específica. A <a href="https://www.gov.br/trabalho-e-emprego/pt-br/acesso-a-informacao/participacao-social/conselhos-e-orgaos-colegiados/comissao-tripartite-partitaria-permanente/normas-regulamentadora/normas-regulamentadoras-vigentes/norma-regulamentadora-no-35-nr-35" target="_blank" rel="noopener noreferrer">NR-35, disponível no Ministério do Trabalho e Emprego</a>, estabelece requisitos para o planejamento do trabalho em altura e para os sistemas de proteção contra quedas.</p>
+<h2>Qual a diferença entre trava-quedas retrátil e deslizante?</h2>
+<p>O trava-quedas retrátil possui um elemento de ligação que se estende e recolhe em um mecanismo alojado no equipamento. As aplicações permitidas, a posição de instalação, a distância necessária e as limitações dependem do modelo e de seu manual. Não presuma que todo dispositivo retrátil pode ser usado em bordas, na horizontal ou abaixo do ponto de conexão do trabalhador.</p>
+<p>O trava-quedas deslizante guiado acompanha o deslocamento em uma linha de vida vertical compatível e atua em conjunto com ela. A linha pode ter características e componentes específicos: não basta escolher uma corda ou um cabo com aparência semelhante. É necessário verificar a combinação autorizada na documentação do fabricante ou importador do dispositivo e dos demais componentes.</p>
+<p>As diferenças não tornam uma opção automaticamente superior. Uma aplicação em escada fixa, uma manutenção em estrutura ou uma atividade em plataforma pode exigir soluções distintas. A seleção do sistema, a inspeção, a forma de utilização e suas limitações devem ser definidas por profissional qualificado ou legalmente habilitado em segurança do trabalho, conforme a orientação oficial para a <a href="https://www.gov.br/trabalho-e-emprego/pt-br/noticias-e-conteudo/2026/setembro/trabalho-em-altura-veja-o-que-muda-nos-treinamentos-e-nas-escadas-fixas-verticais" target="_blank" rel="noopener noreferrer">NR-35 e as alterações de 2026</a>.</p>
+<h2>O que avaliar antes de escolher um trava-quedas</h2>
+<h3>1. Atividade, percurso e necessidade de conexão</h3>
+<p>Descreva onde o profissional iniciará o trabalho, como acessará a posição e quais deslocamentos realizará. A análise deve considerar a necessidade de conexão contínua, os riscos adicionais e as condições que impedem a execução. O equipamento precisa ser adequado a todo o percurso planejado, não apenas ao ponto final da tarefa.</p>
+<h3>2. Ponto de ancoragem e compatibilidade</h3>
+<p>Verifique o sistema e os pontos de ancoragem definidos para a atividade, assim como as conexões previstas e as instruções do fabricante. No modelo deslizante, confirme a compatibilidade com a linha de vida vertical e o comprimento máximo de extensores, quando aplicável. Para qualquer modelo, combine apenas componentes cuja utilização conjunta esteja documentada.</p>
+<h3>3. Distância livre de queda e limites de uso</h3>
+<p>A distância disponível abaixo do trabalhador precisa ser avaliada considerando o sistema completo, a posição de instalação, os possíveis obstáculos e as informações do fabricante. Também devem ser observados os limites declarados, incluindo a massa total aplicável ao sistema. Não use uma distância genérica ou uma imagem de catálogo como cálculo para a sua instalação.</p>
+<h3>4. Cinturão e documentação</h3>
+<p>Confirme o ponto de engate apropriado no cinturão paraquedista, os conectores e as orientações de todos os componentes. Consulte as referências e a documentação antes da compra. Quando aplicável, confira o Certificado de Aprovação e a correspondência entre o CA e o equipamento usando o guia de <a href="/consultar-ca-epi">como consultar CA de EPI</a>.</p>
+<h3>5. Inspeção e conservação</h3>
+<p>Inspecione os elementos do sistema conforme a NR-35, os procedimentos da organização e as instruções dos fabricantes. Observe identificação, integridade, funcionamento e sinais de dano, sem desmontar ou improvisar reparos. Havendo dúvida, retire o equipamento de uso e siga o procedimento aplicável para avaliação e substituição.</p>
+<h2>Trava-quedas retrátil ou deslizante para a sua equipe?</h2>
+<p>Na prática, a decisão começa pela solução definida para o local. Se houver uma linha vertical prevista no projeto ou no procedimento, a equipe técnica precisará confirmar quais dispositivos guiados são compatíveis. Se um retrátil estiver em avaliação, verifique se a referência permite a configuração, a direção de trabalho e o tipo de ancoragem pretendidos.</p>
+<p>Evite misturar componentes por conveniência, prolongar conexões sem previsão do fabricante ou modificar a instalação. Também considere o planejamento de emergência e resgate: um dispositivo de retenção de queda não elimina a necessidade de uma resposta organizada após um incidente.</p>
+<h2>Checklist para solicitar cotação de trava-quedas</h2>
+<ul><li>Descreva a atividade, a estrutura e o percurso de deslocamento.</li><li>Informe o sistema e os pontos de ancoragem definidos pela equipe responsável.</li><li>Especifique modelo, fabricante ou importador e código quando já houver referência aprovada.</li><li>Para dispositivos guiados, inclua a identificação da linha de vida vertical e dos componentes compatíveis.</li><li>Solicite ficha técnica, manual, CA aplicável, quantidade e condições de entrega.</li></ul>
+<h2>Onde pesquisar equipamentos para trabalho em altura</h2>
+<p>Conheça a página de <a href="/trava-quedas">trava-quedas</a> e a categoria de <a href="/trabalho-em-altura">equipamentos para trabalho em altura</a>. Se a equipe também utiliza elementos de ligação, leia o guia de <a href="/blog/talabarte-nr-35-simples-ou-duplo">talabarte simples ou duplo</a>. Para compras corporativas, envie a lista de referências e quantidades à página de <a href="/epi-para-empresas">EPI para empresas</a>; disponibilidade e documentação devem ser confirmadas no atendimento.</p>`,
+    faq: [
+      { q: 'Qual a diferença entre trava-quedas retrátil e deslizante?', a: 'O retrátil usa um elemento de ligação que se estende e recolhe; o deslizante guiado se desloca em uma linha de vida vertical compatível. A aplicação depende das instruções da referência e do sistema planejado.' },
+      { q: 'Posso usar qualquer corda com trava-quedas deslizante?', a: 'Não. A linha de vida vertical e os demais componentes precisam ser compatíveis com o dispositivo conforme as instruções do fabricante e a configuração definida para o sistema.' },
+      { q: 'Todo trava-quedas retrátil pode ser usado na horizontal?', a: 'Não. Verifique as condições, posições e limitações autorizadas para a referência específica, incluindo eventuais restrições relacionadas a bordas e ancoragem.' },
+      { q: 'O que informar ao solicitar cotação?', a: 'Informe a atividade, a configuração do sistema, a referência aprovada, os componentes compatíveis, a quantidade e a documentação necessária.' },
+    ],
+    siloBox: { label: 'Pesquisa e cotação técnica', title: 'Trava-quedas para trabalho em altura', desc: 'Envie a aplicação e as referências para confirmar documentação e disponibilidade.', href: '/trava-quedas', btnText: 'Ver trava-quedas' },
+  },
+  {
     id: 'local-post-selecao-epi-empresas-20261130',
     title: 'Como Selecionar EPI para Empresas: Guia NR-6',
     category: 'Segurança do Trabalho & NR-6',
